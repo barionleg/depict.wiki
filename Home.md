@@ -11,3 +11,8 @@ https://www.simolecule.com/cdkdepict/depict.html
 ![image](https://github.com/user-attachments/assets/13196106-694d-4852-82da-d166182323ed)
 
 https://github.com/Mathpix/mathpix-markdown-it/issues/103
+
+https://hub.docker.com/r/simolecule/cdkdepict/
+
+
+https://en.wikipedia.org/wiki/WAR_(file_format)
